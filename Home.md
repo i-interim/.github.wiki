@@ -1,5 +1,13 @@
 # 🌟 Wiki Technique d'i-interim
 
+> **📢 Ce Wiki est en version BETA (Work in Progress)**
+>
+> **Bienvenue !** Vous êtes sur la première version de notre base de connaissances technique. Il se peut que certaines pages soient incomplètes, qu'elles contiennent des placeholders ou qu'elles aient besoin d'être clarifiées.
+>
+> **Votre participation est requise :** Si une information est manquante ou incorrecte, veuillez la corriger directement ou créer une "Issue" dans le dépôt `.github`. **Aidez-nous à faire de ce Wiki une source fiable !**
+
+---
+
 Bienvenue sur la base de connaissances officielle de l'équipe de développement d'i-interim.
 
 Notre objectif est de connecter les meilleurs talents aux entreprises. Ce Wiki est l'outil indispensable pour documenter notre architecture, nos procédures et les règles métier qui soutiennent cette mission.
