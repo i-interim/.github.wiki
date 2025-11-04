@@ -35,6 +35,8 @@ Vous utiliserez un environnement basé sur Docker pour assurer la parité avec l
 
 ### ☁️ Clonage et Lancement des Projets
 
+> **⚠️ NOTE IMPORTANTE :** Les noms de dépôts ci-dessous (NOM-DU-DEPOT-CORE, etc.) sont des **placeholders**. Ils seront mis à jour par l'équipe d'infrastructure dès que les dépôts de code seront créés. En attendant, ces étapes décrivent le *processus* que vous devrez suivre.
+
 Une fois les outils de base installés, clonez et lancez les projets principaux :
 
 
@@ -61,6 +63,7 @@ Une fois les outils de base installés, clonez et lancez les projets principaux 
     npm install --prefix ./backend/api
     ```
 4.  **Accès Local :** L'application est maintenant accessible via votre navigateur sur `http://localhost:3000`.
+
 
 ---
 
