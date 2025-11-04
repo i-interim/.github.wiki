@@ -14,7 +14,7 @@ Utilisez cette table des matières pour trouver rapidement l'information dont vo
 
 | Catégorie | Description | Lien |
 | :--- | :--- | :--- |
-| **🚀 Onboarding** | Guide complet pour l'installation, les accès et la mise en route. | [[01 - Guide de Démarrage (Onboarding)]] |
+| **🚀 Onboarding** | Guide complet pour l'installation, les accès et la mise en route. | [01 - Guide de Démarrage (Onboarding)](https://github.com/i-interim/.github/wiki/01-%E2%80%90-Guide-de-D%C3%A9marrage-(Onboarding)) |
 | **📐 Standards** | Conventions de code, Git, et processus de Revue de Code (PR). | [[Standards de Code et Conventions]] |
 | **💡 Outils Quotidiens**| Configuration des IDE, extensions recommandées, outils de communication. | [[Outils et Configuration de l'IDE]] |
 
